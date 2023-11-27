@@ -1,6 +1,6 @@
 Welcome to GAIL! GAIL is a Graphics Audio Input library built on vulkan.
 
-[Documentation](github.com/dedouwe26/GAIL/wiki/Documentation)
+[Documentation](github.com/dedouwe26/GAIL/wiki/Documentation) \
 Also in the header files.
 
 [Basics](github.com/dedouwe26/GAIL/wiki/Basics)
