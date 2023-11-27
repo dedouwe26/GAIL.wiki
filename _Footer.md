@@ -1,0 +1,1 @@
+If you have a bug or you have a question that isn't answered in the wik, then you can always add an issue.
